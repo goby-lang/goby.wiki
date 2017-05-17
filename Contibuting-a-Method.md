@@ -108,7 +108,7 @@ We can't have a method without a test case. Let's add a test case.
 The best way to test it is to write Goby code directly and see if evaluating the code returns the desired result. We're using the built-in testing package in Go, so please follow Go's convention in writing tests, especially keeping the failing message understandable.
 
 - Find the test file for your class. If you added a method in `integer.go` then add a test in `integer_test.go`.
-- Create a function name with "Test".
+- Create a function name starting with "Test", so Go will run this function in testing.
 - In this function, use `testEval()` function to evaluate a piece of Goby code.
 - Validate if the returned object is as you expect. If not, write a failing message. The message should include what we expect, and what is the actual output.
 
