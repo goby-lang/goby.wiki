@@ -1,1 +1,1 @@
-Welcome to the Rooby wiki!
+Welcome to the Goby wiki!
