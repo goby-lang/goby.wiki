@@ -65,9 +65,9 @@ Several things to note:
 - Keep a blank line between the code block and description for readability.
 - Use `# =>` if your code got an output.
 
-### Parameters & Returned Values
+### Parameters
 
-We allow documenting parameters and returned values using the `@param` and `@return` keywords:
+We allow documenting parameters using the `@param` keyword:
 
 ```go
 {
@@ -80,7 +80,6 @@ We allow documenting parameters and returned values using the `@param` and `@ret
   // ```
   //
   // @param index [Integer] The position of the target object, starting from 0.
-  // @return [Object] The retrieved object in the array.
   Name: "at",
 },
 ```
@@ -91,15 +90,52 @@ The pattern works like this:
 - The first element after `@param` is the name of the argument.
 - The second element is the class of this parameter.
 - After that is description.
-
-Also:
-
 - A `@param` is skipped if no name & class specified.
-- `@return` does not need a name. You only specify its class.
+- If multiple types are allowed for this parameter, use `Object` as its type.
 
-For now we only support one-line description for a parameter, and no code block. 
+### Returned Values
 
-## Don't
+Returned values work like parameters but with some differences.
+
+```go
+{
+  // @return [Object] The retrieved object in the array.
+  Name: "at",
+},
+```
+
+- The first element after `@return` is its class.
+- After that is description.
+- A `return` is skipped if no class specified.
+- If the returned value is possibly two or three types, list them all in multiple lines. If it is possibly any type, use `Object`. For example:
+
+```go
+{
+  // @return [Object] The object at the target position.
+  // @return [Null] Returns a Null if no value is at the target position.
+  Name: "index",
+},
+```
+
+For now we only support one-line description for parameters and returned values, and no code block. 
+
+## Class Links
+
+The class names are converted into links, so instead of writing:
+
+```go
+// Returns integer.
+```
+
+write:
+
+```go
+// Returns a Integer.
+```
+
+The parser matches the names for classes so remember to capitalise them.
+
+## Unsupported Comments
 
 Currently the documentation only supports `//` comments, but not `/* */`. The following comments will be ignored:
 
