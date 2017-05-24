@@ -93,6 +93,28 @@ The pattern works like this:
 - A `@param` is skipped if no name & class specified.
 - If multiple types are allowed for this parameter, use `Object` as its type.
 
+For unlimited number of parameters, add `*args` as arguments:
+
+```go
+{
+  // Adds any number of Object to the receiver.
+  //
+  // @param *args [Object]
+  Name: "push",
+},
+```
+
+For block argument, add `&block` as argument:
+
+```go
+{
+  // Yields each element into the given block.
+  //
+  // @param &block [Block]
+  Name: "each",
+},
+```
+
 ### Returned Values
 
 Returned values work like parameters but with some differences.
