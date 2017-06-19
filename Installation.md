@@ -26,6 +26,8 @@ require 'net/http'
 $ go get github.com/goby-lang/goby
 ```
 
+5. Run `goby -v` to verify.
+
 ## Via homebrew
 
 **Please checkout the [latest release](https://github.com/goby-lang/goby/releases) before using this approach**
