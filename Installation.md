@@ -6,7 +6,7 @@ Goby requires environment variable `$GOBY_ROOT` for installing libraries. Add th
 export GOBY_ROOT=/usr/local/goby
 ```
 
-However, you can set any path as your `$GOBY_ROOT`.
+You can set any path as your `$GOBY_ROOT`.
 
 The most common messages you'll see if you do not set `$GOBY_ROOT` are 'library not found'. For example:
 
@@ -18,7 +18,7 @@ require 'net/http'
 ## Install From Source
 
 1. You must have Golang installed
-2. You must have set $GOPATH
+2. You must have set `$GOPATH`
 3. Add your $GOPATH/bin into $PATH
 4. Run following command 
 
