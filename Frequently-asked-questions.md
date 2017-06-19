@@ -4,7 +4,7 @@ I’m not quite sure yet, it’s just a goal I want to achieve. And my major goa
 
 ### Is it just syntactic sugar over Go?
 
-It can’t be syntactic sugar over Go because we are building an abstrction layer upon it, not forking go and modifying its parser. So we certainly need to keep improve our implementation to make it as performant as possible.
+It can’t be syntactic sugar over Go because we are building an abstraction layer upon it, not forking go and modifying its parser. So we certainly need to keep improve our implementation to make it as performant as possible.
 
 ###  Is it an upgraded version of ruby with other improvements?
 
