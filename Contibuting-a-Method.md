@@ -30,8 +30,8 @@ In `vm/` dir, the functions in each builtin (native) class file are organized as
 
 For adding comments as API doc, see [Documenting-Goby-Code](https://github.com/goby-lang/goby/wiki/Documenting-Goby-Code).
 
-![](wiki/organization1.png)
-![](wiki/organization2.png)
+![organization of functions 1](https://github.com/goby-lang/goby/blob/master/wiki/organization1.png)
+![organization of functions 2](https://github.com/goby-lang/goby/blob/master/wiki/organization2.png)
 
 ### 3. Add a Method
 
