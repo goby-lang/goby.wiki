@@ -10,7 +10,24 @@ All built-in classes are all in `/vm` directory, each file represents a class. I
 | String | string.go | builtinStringMethods |
 | Array | array.go | builtinArrayMethods |
 
-### 2. Add a Method
+### 2. Keep the file organized
+
+In `vm/` dir, the functions in each builtin (native) class file are organized as follows:
+(except vm-related files such as vm.go, instruction.go or thread.go)
+
+1. type declaration
+2. variable/constant/interface declaration (optional)
+3. Goby class methods
+4. Goby instance methods
+5. internal functions
+  a. initialization functions
+  b. polymorphic helper functions
+  c. other (non-polymorphic) helper functions
+6. addition (optional)
+  * declarations (such as type)
+  * helper functions
+
+### 3. Add a Method
 
 Adding a new method is adding an element in the array. The element includes two parts, `Name` and `Fn`. A `Name` is what the method is called, and `Fn` usually looks like:
 
@@ -29,7 +46,7 @@ Usually you don't have to modify this structure, neither variable names, but you
 - `blockFrame` is a block brought into this method.
 - `Object` is always the returned value because in Goby everything is an object!
 
-### 3. Add a Method: An Example
+### 4. Add a Method: An Example
 
 Let's try adding a `index` method to the `Array` class that allows us to find a `String` or `Integer` in an array!
 
@@ -101,7 +118,7 @@ Find the `builtinArrayMethods` variable in `vm/array.go`. Follow the comments an
 }
 ```
 
-### 4. Add Test Cases
+### 5. Add Test Cases
 
 We can't have a method without a test case. Let's add a test case.
 
@@ -112,7 +129,7 @@ The best way to test it is to write Goby code directly and see if evaluating the
 - In this function, use `testEval()` function to evaluate a piece of Goby code.
 - Validate if the returned object is as you expect. If not, write a failing message. The message should include what we expect, and what is the actual output.
 
-### 5. Add Test Cases: An Example
+### 6. Add Test Cases: An Example
 
 Let's add a test case for the `#index` method we just added. In `array_test.go`, we add the following code block.
 
@@ -142,6 +159,6 @@ func TestIndexMethod(t *testing.T) {
 }
 ```
 
-### 6. Finally 
+### 7. Finally 
 
 Run `make test` in project root directory to see if all tests passed. If so, congratulations! Now push and create a pull request!
