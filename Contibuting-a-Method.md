@@ -19,7 +19,7 @@ In `vm/` dir, the functions in each builtin (native) class file are organized as
 2. variable/constant/interface declaration (optional)
 3. Goby class methods -- Add comments to each method for API doc
 4. Goby instance methods -- Add comments to each method for API doc
-  * *keep the instance methods in **alphabetical order**
+> keep the instance methods in **alphabetical order**
 5. internal functions
   a. initialization functions
   b. polymorphic helper functions
