@@ -27,8 +27,8 @@ In `vm/` dir, the functions in each builtin (native) class file are organized as
   * declarations (such as type)
   * helper functions
 
-![](wiki/wiki/organization1.png)
-![](wiki/wiki/organization2.png)
+![](wiki/organization1.png)
+![](wiki/organization2.png)
 
 ### 3. Add a Method
 
