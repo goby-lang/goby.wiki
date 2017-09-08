@@ -15,10 +15,10 @@ All built-in classes are all in `/vm` directory, each file represents a class. I
 In `vm/` dir, the functions in each builtin (native) class file are organized as follows:
 (except vm-related files such as vm.go, instruction.go or thread.go)
 
-1. type declaration -- Add comments to describe the class for API doc
+1. type declaration -- Add comments to describe the class for **API doc**
 2. variable/constant/interface declaration (optional)
-3. Goby class methods -- Add comments to each method for API doc
-4. Goby instance methods -- Add comments to each method for API doc
+3. Goby class methods -- Add comments to each method for **API doc**
+4. Goby instance methods -- Add comments to each method for **API doc**
 > keep the instance methods in **alphabetical order**
 5. internal functions
   a. initialization functions
@@ -27,6 +27,8 @@ In `vm/` dir, the functions in each builtin (native) class file are organized as
 6. addition (optional)
   * declarations (such as type)
   * helper functions
+
+For adding comments as API doc, see [Documenting-Goby-Code](https://github.com/goby-lang/goby/wiki/Documenting-Goby-Code).
 
 ![](wiki/organization1.png)
 ![](wiki/organization2.png)
