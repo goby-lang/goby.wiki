@@ -10,7 +10,7 @@ All built-in classes are all in `/vm` directory, each file represents a class. I
 | String | string.go | builtinStringMethods |
 | Array | array.go | builtinArrayMethods |
 
-### 2. Keep the file organized
+### 2. Keep the files organized
 
 In `vm/` dir, the functions in each builtin (native) class file are organized as follows:
 (except vm-related files such as vm.go, instruction.go or thread.go)
@@ -26,6 +26,9 @@ In `vm/` dir, the functions in each builtin (native) class file are organized as
 6. addition (optional)
   * declarations (such as type)
   * helper functions
+
+![](wiki/wiki/organization1.png)
+![](wiki/wiki/organization2.png)
 
 ### 3. Add a Method
 
