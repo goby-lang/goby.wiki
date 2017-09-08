@@ -10,15 +10,15 @@ All built-in classes are all in `/vm` directory, each file represents a class. I
 | String | string.go | builtinStringMethods |
 | Array | array.go | builtinArrayMethods |
 
-### 2. Keep the files organized
+### 2. Keep the files organized and add comments
 
 In `vm/` dir, the functions in each builtin (native) class file are organized as follows:
 (except vm-related files such as vm.go, instruction.go or thread.go)
 
-1. type declaration
+1. type declaration -- Add comments to describe the class for API doc
 2. variable/constant/interface declaration (optional)
-3. Goby class methods
-4. Goby instance methods
+3. Goby class methods -- Add comments to each method for API doc
+4. Goby instance methods -- Add comments to each method for API doc
 5. internal functions
   a. initialization functions
   b. polymorphic helper functions
