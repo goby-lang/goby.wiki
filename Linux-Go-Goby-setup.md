@@ -1,12 +1,12 @@
 These are the steps required in order to prepare Go (1.9) and Goby on a clean Linux installation.
 
-1. Install go from source (in `/usr/local`):
+#### Install go from source (in `/usr/local`)
 
     $ wget https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz -O /tmp/golang-1.9.tar.gz
     $ sudo tar xv -C /usr/local -f /tmp/golang-1.9.tar.gz
     $ sudo mv /usr/local/go /usr/local/go-1.9
 
-2. Set the paths.
+#### Set the paths
 
 The most generic solution is to use `$HOME/.bashrc`.  
 
@@ -21,7 +21,7 @@ Add the go workspace binaries to the path:
 
 note that if your terminal is set to run as login shell, then you'll need to modify `$HOME/.bash_profile` instead.
 
-2. Optionally add a shell function for selecting Go version:
+#### Optionally add a shell function for selecting Go version
 
     $ cat <<<'STR' >> $HOME/.bashrc
     # Switch go version; assumes that go versions are installed as `/usr/lib/go-1.X`
@@ -38,11 +38,11 @@ note that if your terminal is set to run as login shell, then you'll need to mod
     goswitch 1.9
     STR
 
-doing so will select Go 1.9 on terminal invocation.
+doing so will automatically select Go 1.9 on terminal invocation.
 
-3. Reload the shell configuration, and download the repository:
+#### Reload the shell configuration, and download the repository:
 
     $ source ~/.bashrc
     $ go get github.com/goby-lang/goby
 
-4. Happy hacking!
+#### Happy hacking!
