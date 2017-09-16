@@ -10,7 +10,7 @@ These are the steps required in order to prepare Go (1.9) and Goby on a clean Li
 
 The most generic solution is to use `$HOME/.bashrc`.  
 
-Setting the GOPATH to $HOME is a common setup, and will result in the go workspace being created as `$HOME/go`.
+Setting the `GOPATH` to `$HOME` is a common setup, and will result in the go workspace being created as `$HOME/go`.
 
     $ echo 'export GOPATH=$HOME' >> $HOME/.bashrc
     $ echo 'export GOBY_ROOT=$GOPATH/src/github.com/goby-lang/goby' >> $HOME/.bashrc
@@ -21,7 +21,7 @@ Add the go workspace binaries to the path:
 
 Note that if your terminal is set to run as login shell, then you'll need to modify `$HOME/.bash_profile` instead.
 
-#### Optionally add a shell function for selecting Go version
+#### Optionally add a shell function for selecting the Go version
 
     $ cat <<<'STR' >> $HOME/.bashrc
     # Switch go version; assumes that go versions are installed as `/usr/lib/go-1.X`
