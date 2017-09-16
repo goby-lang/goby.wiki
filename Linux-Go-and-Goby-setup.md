@@ -12,7 +12,7 @@ The most generic solution is to use `$HOME/.bashrc`.
 
 Setting `$GOPATH` (the path of the Go workspace) to `$HOME/go` is a common setup:
 
-    $ echo 'export GOPATH=$HOME' >> $HOME/.bashrc
+    $ echo 'export GOPATH=$HOME/go' >> $HOME/.bashrc
     $ echo 'export GOBY_ROOT=$GOPATH/src/github.com/goby-lang/goby' >> $HOME/.bashrc
 
 Add the go workspace binaries to the path:
