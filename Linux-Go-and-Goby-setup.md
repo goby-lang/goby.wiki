@@ -1,10 +1,10 @@
 These are the steps required in order to prepare Go (1.9) and Goby on a clean Linux installation.
 
-#### Install go from source (in `/usr/local`)
+#### Install go from source (in `/usr/lib`)
 
     $ wget https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz -O /tmp/golang-1.9.tar.gz
-    $ sudo tar xv -C /usr/local -f /tmp/golang-1.9.tar.gz
-    $ sudo mv /usr/local/go /usr/local/go-1.9
+    $ sudo tar xv -C /usr/lib -f /tmp/golang-1.9.tar.gz
+    $ sudo mv /usr/lib/go /usr/lib/go-1.9
 
 #### Set the paths
 
