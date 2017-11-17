@@ -1,4 +1,4 @@
-These are the steps required in order to setup Go (1.9), Goby and PostgreSQL on a Linux installation.
+These are the steps required in order to setup Go (1.9), Goby and PostgreSQL on a Linux system.
 
 ### Install go from source (in `/usr/lib`)
 
