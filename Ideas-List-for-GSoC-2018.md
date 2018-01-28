@@ -15,6 +15,11 @@ As a language expected to be used on production, Goby should optimize its memory
 
 Depending on the number of superclasses of current object, it can be time consuming to lookup a `method` or `constant`. To solve this problem, Goby should be able to cache the lookup result. So when the next time we try to call the same method, we can skip the lookup process and use the cached method/constant directly.
 
+### Improve the `Plugin` System's Integration
+
+Goby has an awesome feature called [`Plugin System`](https://goby-lang.gitbooks.io/goby/content/plugin-system.html), which lets users be able to integrate Go program dynamically. Our [demo site](http://sample.goby-lang.org) uses it to interact with Postgresql by just calling Golang's packages.
+
+And our next goal is to design a way for users to easily integrate Go packages with Goby program without manually setting up Go's environment.
 
 --------
 
