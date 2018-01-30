@@ -3,9 +3,12 @@
 We already have a REPL similar to Ruby's `irb`. But there're [some bugs](https://github.com/goby-lang/goby/issues?q=is%3Aissue+is%3Aopen+label%3AREPL) to fix.
 We also would like to implement some more features, like auto-completion, syntax highlight etc.
 
+![](https://camo.githubusercontent.com/6cf9a91a9a17437742d97660a000cad49d4f589f/68747470733a2f2f692e696d6775722e636f6d2f314c65376e54652e676966)
+
 **Required Skill:** 
   - Basic knowledge about Golang
-  - Knowing how Goby's `igb` works
+ 
+> You can get how Goby's REPL `igb` works by reading [manual-test script](https://github.com/goby-lang/goby/blob/master/igb/manual_test.md)
 
 **Mentor:**  [@st0012](https://github.com/st0012), [@hachi8833](https://github.com/hachi8833)
 
@@ -35,7 +38,7 @@ Depending on the number of superclasses of current object, looking-up a `method`
 
 **Required Skill:**
   - Basic knowledge about Golang
-  - Know how does Ruby perform constant/method lookup (highly recommend [`Ruby under a microscope`](https://patshaughnessy.net/ruby-under-a-microscope) for this topic)
+  - Knowing how does Ruby perform constant/method lookup (highly recommend [`Ruby under a microscope`](https://patshaughnessy.net/ruby-under-a-microscope) for this topic)
 
 **Mentor:**  [@st0012](https://github.com/st0012), [@Maxwell-Alexius](https://github.com/Maxwell-Alexius)
 
