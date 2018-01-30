@@ -21,11 +21,11 @@ Goby has an awesome feature called [`Plugin System`](https://goby-lang.gitbooks.
 
 And our next goal is to provide a way to integrate Go packages easily with Goby programs, without setting up Go's environment manually.
 
-## Adding logging/job queue features
+### Adding logging/job queue features
 
 We need some extensible and sophisticated logging/job queue features for providing and managing web services. For this, first we need a native Time or Timezone class to handle time representations. A [Prototype of Time class](https://github.com/goby-lang/goby/pull/525).
 
-## Adding a class to access Goby's parser
+### Adding a class to access Goby's parser
 
 It would be great and helpful if Goby has a parser class like Ruby's [Ripper](http://ruby-doc.org/stdlib-2.5.0/libdoc/ripper/rdoc/Ripper.html) class. The parser can help inspect Goby programs' behaviors by Rubyists or other language creators.
 
