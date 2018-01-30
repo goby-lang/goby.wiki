@@ -37,7 +37,7 @@ Depending on the number of superclasses of current object, looking-up a `method`
   - Basic knowledge about Golang
   - Know how does Ruby perform constant/method lookup (highly recommend [`Ruby under a microscope`](https://patshaughnessy.net/ruby-under-a-microscope) for this topic)
 
-**Mentor:**  [@st0012](https://github.com/st0012)
+**Mentor:**  [@st0012](https://github.com/st0012), [@Maxwell-Alexius](https://github.com/Maxwell-Alexius)
 
 ## Improving the `Plugin` System
 
